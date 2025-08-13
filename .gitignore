@@ -1,21 +1,3 @@
-# Node / Expo
-node_modules/
-.expo/
-.expo-shared/
-dist/
-web-build/
-package-lock.json
-
-# iOS / Android build
-ios/Pods/
-ios/build/
-android/.gradle/
-android/app/build/
-android/build/
-
-# OS skräp
-.DS_Store
-Thumbs.db
 
 # Env & hemligheter
 .env
@@ -25,8 +7,15 @@ Thumbs.db
 *.mobileprovision
 *.jks
 
+# Node & Expo
+node_modules/
+.expo/
+dist/
+build/
+
 # Expo artifacts
 *.tar.gz
 *.apk
 *.aab
 *.ipa
+
