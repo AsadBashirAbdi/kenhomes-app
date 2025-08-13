@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Vattenavstängning i fastigheten",
+    "message": "Vattnet kommer vara avstängt 14 augusti mellan 09:00–12:00 pga rörarbeten.",
+    "date": "2025-08-10",
+    "image": "https://example.com/vatten.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Ny tvättmaskin installerad",
+    "message": "Tvättmaskinen i tvättstugan är nu utbytt till en ny och modern modell.",
+    "date": "2025-08-05"
+  },
+  {
+    "id": 3,
+    "title": "Gårdsfest 25 augusti",
+    "message": "Vi arrangerar en gemensam gårdsfest för alla boende. Anmälan till reception senast 20 augusti.",
+    "date": "2025-08-12"
+  },
+  {
+    "id": 4,
+    "title": "Parkeringsregler",
+    "message": "Nya parkeringsregler träder i kraft från 1 september. Se bifogat dokument för mer information.",
+    "date": "2025-08-08"
+  }
+]

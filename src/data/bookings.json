@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "resource": "Tvättstuga 1",
+    "description": "Modern tvättstuga på bottenplan",
+    "availableSlots": [
+      "2025-08-14 09:00", 
+      "2025-08-14 12:00", 
+      "2025-08-14 15:00",
+      "2025-08-15 09:00",
+      "2025-08-15 15:00",
+      "2025-08-16 12:00"
+    ]
+  },
+  {
+    "id": 2,
+    "resource": "Gemensam lokal",
+    "description": "Stor festlokal för 50 personer",
+    "availableSlots": [
+      "2025-08-16 18:00", 
+      "2025-08-20 14:00",
+      "2025-08-23 19:00",
+      "2025-08-25 16:00"
+    ]
+  },
+  {
+    "id": 3,
+    "resource": "Gästlägenhet",
+    "description": "1-rums gästlägenhet för besökare",
+    "availableSlots": [
+      "2025-08-18 15:00",
+      "2025-08-22 12:00",
+      "2025-08-28 14:00"
+    ]
+  },
+  {
+    "id": 4,
+    "resource": "Cykelverkstad",
+    "description": "Verkstad med verktyg för cykelreparationer",
+    "availableSlots": [
+      "2025-08-15 10:00",
+      "2025-08-17 14:00",
+      "2025-08-19 16:00"
+    ]
+  }
+]

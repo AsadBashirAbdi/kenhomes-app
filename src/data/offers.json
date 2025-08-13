@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Hemförsäkring",
+    "subtitle": "Första månaden gratis!",
+    "description": "Skydda ditt hem med vår omfattande hemförsäkring. Täcker skador, stöld och rättsskydd.",
+    "image": "https://example.com/hemforsakring.jpg",
+    "link": "https://example.com/hemforsakring",
+    "badge": "Populärast",
+    "price": "Från 299 kr/mån"
+  },
+  {
+    "id": 2,
+    "title": "Djurförsäkring",
+    "subtitle": "Helt utan karenstid!",
+    "description": "Ge ditt husdjur den bästa vården med vår djurförsäkring. Täcker veterinärkostnader och operation.",
+    "image": "https://example.com/djurforsakring.jpg",
+    "link": "https://example.com/djurforsakring",
+    "badge": "Nyhet",
+    "price": "Från 149 kr/mån"
+  },
+  {
+    "id": 3,
+    "title": "Bilförsäkring",
+    "subtitle": "Bärgningshjälp dygnet runt!",
+    "description": "Komplett bilförsäkring med 24/7 bärgning, hyrbilar och skadereglering på plats.",
+    "image": "https://example.com/bilforsakring.jpg",
+    "link": "https://example.com/bilforsakring",
+    "badge": "",
+    "price": "Från 2 499 kr/år"
+  },
+  {
+    "id": 4,
+    "title": "Mobilabonnemang",
+    "subtitle": "Studentrabatt 25%",
+    "description": "Obegränsad surf och samtal i Sverige. Roaming ingår i Europa. Snabb 5G-uppkoppling.",
+    "image": "https://example.com/mobilabonnemang.jpg",
+    "link": "https://example.com/mobilabonnemang",
+    "badge": "Rabatt",
+    "price": "Från 199 kr/mån"
+  }
+]

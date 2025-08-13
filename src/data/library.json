@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Brandsäkerhetsregler.pdf",
+    "category": "Säkerhet",
+    "size": "2.3 MB",
+    "date": "2025-06-15",
+    "url": "https://example.com/brandsakerhetsregler.pdf"
+  },
+  {
+    "id": 2,
+    "name": "Husets trivselregler.pdf",
+    "category": "Regler",
+    "size": "1.8 MB",
+    "date": "2025-05-20",
+    "url": "https://example.com/trivselregler.pdf"
+  },
+  {
+    "id": 3,
+    "name": "Avfallshantering och återvinning.pdf",
+    "category": "Miljö",
+    "size": "3.1 MB",
+    "date": "2025-07-10",
+    "url": "https://example.com/avfallshantering.pdf"
+  },
+  {
+    "id": 4,
+    "name": "Hyreskontrakt - Mall.docx",
+    "category": "Kontrakt",
+    "size": "856 KB",
+    "date": "2025-03-01",
+    "url": "https://example.com/hyreskontrakt.docx"
+  },
+  {
+    "id": 5,
+    "name": "Fastighetsskötsel schema.xlsx",
+    "category": "Underhåll",
+    "size": "1.2 MB",
+    "date": "2025-08-01",
+    "url": "https://example.com/skotselschema.xlsx"
+  }
+]

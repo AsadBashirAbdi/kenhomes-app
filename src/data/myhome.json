@@ -1,0 +1,42 @@
+{
+  "apartmentNumber": "B42",
+  "address": "Exempelgatan 12, 123 45 Stockholm",
+  "tenantName": "Ken Homes",
+  "contractStart": "2022-05-01",
+  "contractEnd": "2025-04-30",
+  "rentAmount": 4500,
+  "services": [
+    {
+      "id": 1,
+      "title": "Felanmälan – trasig hiss",
+      "description": "Hiss B stannar inte på våning 3",
+      "status": "Under behandling",
+      "date": "2025-08-10",
+      "priority": "Hög"
+    },
+    {
+      "id": 2,
+      "title": "Byte av eluttag",
+      "description": "Eluttag i kök behöver bytas",
+      "status": "Planerad",
+      "date": "2025-08-08",
+      "priority": "Låg"
+    },
+    {
+      "id": 3,
+      "title": "Läckage i badrum",
+      "description": "Vatten droppar från duschen",
+      "status": "Avslutad",
+      "date": "2025-07-25",
+      "priority": "Hög"
+    }
+  ],
+  "contact": {
+    "propertyManager": "Fastighets AB KenHomes",
+    "phone": "08-123 456 78",
+    "email": "service@kenhomes.se",
+    "emergencyPhone": "08-123 456 99"
+  },
+  "parkingSpot": "P-23",
+  "storageRoom": "F-15"
+}

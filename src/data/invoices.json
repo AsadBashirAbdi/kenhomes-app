@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "number": "F-2025-123",
+    "amount": 5200,
+    "status": "unpaid",
+    "dueDate": "2025-09-01",
+    "description": "Hyra september 2025",
+    "details": {
+      "rent": 4500,
+      "utilities": 450,
+      "parking": 250
+    }
+  },
+  {
+    "id": 2,
+    "number": "F-2025-098",
+    "amount": 5200,
+    "status": "paid",
+    "dueDate": "2025-08-01",
+    "description": "Hyra augusti 2025",
+    "paidDate": "2025-07-28",
+    "details": {
+      "rent": 4500,
+      "utilities": 450,
+      "parking": 250
+    }
+  },
+  {
+    "id": 3,
+    "number": "F-2025-076",
+    "amount": 5200,
+    "status": "paid",
+    "dueDate": "2025-07-01",
+    "description": "Hyra juli 2025",
+    "paidDate": "2025-06-30",
+    "details": {
+      "rent": 4500,
+      "utilities": 450,
+      "parking": 250
+    }
+  },
+  {
+    "id": 4,
+    "number": "F-2025-145",
+    "amount": 850,
+    "status": "unpaid",
+    "dueDate": "2025-08-25",
+    "description": "Reparation - kökskran",
+    "details": {
+      "labor": 600,
+      "materials": 250
+    }
+  }
+]

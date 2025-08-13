@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "author": "Anna Karlsson",
+    "avatar": "AK",
+    "message": "Hej alla! Ska vi ha en gårdsfest i september?",
+    "date": "2025-08-10",
+    "time": "14:30",
+    "replies": 3
+  },
+  {
+    "id": 2,
+    "author": "Johan Persson",
+    "avatar": "JP",
+    "message": "Jag kan grilla om vi har festen! Har både grill och kol hemma.",
+    "date": "2025-08-11",
+    "time": "09:15",
+    "replies": 1
+  },
+  {
+    "id": 3,
+    "author": "Maria Lindberg",
+    "avatar": "ML",
+    "message": "Har någon sett min katt Whiskers? Han kom inte hem igår kväll. Grå med vita tassar.",
+    "date": "2025-08-12",
+    "time": "07:45",
+    "replies": 5
+  },
+  {
+    "id": 4,
+    "author": "Erik Svensson",
+    "avatar": "ES",
+    "message": "Tack för hjälpen med att bära upp TV:n igår! Grannsamhället är verkligen fantastiskt här.",
+    "date": "2025-08-13",
+    "time": "11:20",
+    "replies": 2
+  },
+  {
+    "id": 5,
+    "author": "Lisa Chen",
+    "avatar": "LC",
+    "message": "Finns det intresse för en bokclub? Tänkte vi kunde träffas en gång i månaden.",
+    "date": "2025-08-13",
+    "time": "16:45",
+    "replies": 0
+  }
+]
