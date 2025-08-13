@@ -1,203 +1,166 @@
-# KenHomes App - React Native Prototyp
+# 🏠 KenHomes - Complete AVY Boende Clone
 
-En interaktiv prototyp av KenHomes-appen baserad på AVY-appens struktur och funktionalitet.
+**KenHomes** är en fullständig klon av AVY:s Boende-app, byggd med React Native, Expo och TypeScript. Appen innehåller alla moduler och funktioner från originalappen med KENHOMES branding.
 
-## 📱 Om Appen
+## ✅ Implementerade Moduler
 
-KenHomes är en digital boendeassistent som hjälper hyresgäster att hantera sitt boende. Appen är byggd som en React Native-prototyp baserad på en komplett analys av AVY-appen.
+### 📱 **Huvudfunktioner**
+- **📢 Anslagstavla** - Meddelanden från hyresvärden med detaljer och bilagor
+- **📅 Bokning** - Boka gemensamma resurser (tvättstuga, bastu, lokaler)
+- **📚 Bibliotek** - Dokument och filer med nedladdning
+- **💰 Fakturor** - Se och betala fakturor med detaljerad specifikation
+- **👥 Community** - Forum för kommunikation mellan grannar
+- **🏠 Mitt hem** - Kontraktsinformation och serviceärenden
+- **🎁 För ditt hem** - Erbjudanden (försäkringar, bredband, etc.)
 
-### ✨ Funktioner
+### 🎨 **Design & UX**
+- **KENHOMES Branding**: Primär #1E3233, Sekundär #FFD700
+- **Interaktiv feedback**: Röd ram (#fd2d00) vid tryck/focus/hover
+- **Responsiv design** för iOS och Android
+- **Anpassad logotyp** i header
+- **Modern UI** med shadows, rounded corners och smooth animations
 
-- **Hemskärm**: Översikt över alla huvudfunktioner
-- **Anslagstavla**: Meddelanden från fastighetsförvaltning
-- **Fakturor**: Hantering av hyror och betalningar
-- **Mer**: Inställningar och användarinformation
-
-### 🎨 Design & Branding
-
-- **Primärfärg**: #1E3233 (Dark Teal)
-- **Sekundärfärg**: #FFD700 (Gold)
-- **Responsiv design**: Anpassar sig till olika skärmstorlekar
-- **Material Design**: Moderna UI-komponenter
+### 🛠 **Teknisk Stack**
+- **React Native** med Expo SDK
+- **TypeScript** för typsäkerhet
+- **React Navigation** (Tab + Stack navigatorer)
+- **Custom hooks** för datahantering
+- **JSON mock-data** för alla moduler
+- **Automatisk emulator-startup** via `run.command`
 
 ## 🚀 Installation & Körning
 
-### Förutsättningar
+### **Förutsättningar**
+- Node.js 18+
+- Android Studio (för Android-emulator)
+- Xcode (för iOS-simulator, endast Mac)
 
-- Node.js (v18 eller senare)
-- npm eller yarn
-- Android Studio med emulator ELLER fysisk Android-enhet
-- Expo CLI (valfritt för enklare utveckling)
+### **Steg 1: Installation**
+```bash
+npm install
+```
 
-### Steg-för-steg installation
+### **Steg 2: Starta appen**
 
-1. **Klona projektet**
-   ```bash
-   cd KenHomesApp
-   ```
+#### **Automatiskt (rekommenderat):**
+```bash
+# Dubbelklicka på run.command eller:
+./run.command
+```
+Detta startar automatiskt:
+- Android-emulator (Pixel_7)
+- Installerar dependencies
+- Rensar cache
+- Öppnar appen i emulatorn
 
-2. **Installera dependencies**
-   ```bash
-   npm install
-   ```
+#### **Manuellt:**
+```bash
+# Starta Android-emulator först, sedan:
+npx expo start --android
 
-3. **Starta utvecklingsservern**
-   ```bash
-   # För Expo (rekommenderat för utveckling)
-   npx expo start
-   
-   # ELLER för React Native CLI
-   npx react-native start
-   ```
+# Eller för iOS:
+npx expo start --ios
 
-4. **Kör på Android**
-   ```bash
-   # Kontrollera att emulator körs
-   adb devices
-   
-   # Starta appen på Android
-   npm run android
-   # ELLER
-   npx react-native run-android
-   ```
+# Eller för webb:
+npx expo start --web
+```
 
-### 📱 Testning på Emulator
-
-Appen är optimerad för Android emulator `emulator-5554`. Se till att:
-
-1. Android emulator körs
-2. USB debugging är aktiverat (för fysisk enhet)
-3. Utvecklingsservern är startad
+### **Steg 3: Testa på telefon**
+1. Installera **Expo Go** från App Store/Google Play
+2. Kör `npx expo start`
+3. Scanna QR-koden med Expo Go
 
 ## 📁 Projektstruktur
 
 ```
 KenHomesApp/
 ├── src/
-│   ├── components/          # Återanvändbara UI-komponenter
-│   │   ├── FeatureCard.tsx
-│   │   └── KenHomesHeader.tsx
-│   ├── navigation/          # Navigation setup
+│   ├── components/          # UI-komponenter
+│   │   ├── FeatureCard.tsx  # Huvudmodul-kort
+│   │   └── OfferCard.tsx    # Erbjudande-kort
+│   ├── screens/             # Alla skärmar
+│   │   ├── HomeScreen.tsx   # Huvudskärm
+│   │   ├── NoticesScreen.tsx
+│   │   ├── InvoicesScreen.tsx
+│   │   └── ...
+│   ├── navigation/          # React Navigation
 │   │   └── AppNavigator.tsx
-│   ├── screens/            # Skärmkomponenter
-│   │   ├── HomeScreen.tsx
-│   │   ├── AnslagstavlaScreen.tsx
-│   │   ├── MessageDetailScreen.tsx
-│   │   ├── FakturorScreen.tsx
-│   │   └── MerScreen.tsx
-│   ├── styles/             # Design system
-│   │   ├── colors.ts
-│   │   └── dimensions.ts
-│   └── utils/              # Utilities och data
-│       └── avyData.ts
-├── docs/                   # Dokumentation
-├── android/                # Android-specifik konfiguration
-├── ios/                    # iOS-specifik konfiguration (framtida)
+│   ├── data/               # Mock JSON-data
+│   │   ├── notices.json
+│   │   ├── invoices.json
+│   │   └── ...
+│   ├── hooks/              # Custom hooks
+│   │   └── useData.ts
+│   └── styles/             # Tema och färger
+│       └── theme.ts
+├── assets/
+│   └── branding/           # Logotyp
+│       └── kenhomes_logo.png
+├── run.command            # Automatisk startskript
 └── README.md
 ```
 
-## 🎯 Baserat på AVY-app Analys
+## 🎯 Funktioner & Demo
 
-Denna prototyp är baserad på en komplett crawling och analys av AVY-appen:
+### **Interaktivitet**
+- ✅ **Klickbara kort** med röd ram-feedback
+- ✅ **Navigation** mellan alla moduler
+- ✅ **Mock-data** för realistisk upplevelse
+- ✅ **Dialoger** för alla åtgärder (betalning, bokning, etc.)
+- ✅ **Badge-notifikationer** (obetalda fakturor)
 
-### Extraherade Data
-- **3 unika skärmar** analyserade
-- **98 UI-element** katalogiserade
-- **Navigation och flöden** kartlagda
-- **Design patterns** identifierade
+### **Modulspecifika funktioner**
+- **Anslagstavla**: Lista + detaljvy med datum och bilagor
+- **Bokning**: Resurslista + tidsbokning med bekräftelse
+- **Bibliotek**: Dokumentlista + nedladdning (mock)
+- **Fakturor**: Lista med status + detaljvy med betalknapp
+- **Community**: Forum med avatar + reply-funktion
+- **Mitt hem**: Kontraktsinfo + serviceärenden med status
+- **Erbjudanden**: Kategoriserade erbjudanden + externa länkar
 
-### Implementerade Funktioner
-- Hemskärm med huvudfunktioner
-- Anslagstavla med meddelanden
-- Navigation mellan skärmar
-- Responsiv layout baserad på originaldata
+## 🔧 Utveckling
 
-## 🛠 Utveckling
-
-### Teknologier
-- **React Native** 0.74.0
-- **TypeScript** för typsäkerhet
-- **React Navigation** för navigering
-- **Expo** för utvecklingsverktyg
-- **Vector Icons** för ikoner
-
-### Design System
-- Modulära stilar i `src/styles/`
-- Responsiva dimensioner
-- KENHOMES brandprofil
-- Tillgänglighetsoptimerad
-
-## 🔧 Anpassning
-
-### Färger
-Uppdatera färger i `src/styles/colors.ts`:
-```typescript
-export const Colors = {
-  primary: '#1E3233',    // Huvudfärg
-  secondary: '#FFD700',  // Accentfärg
-  // ...
-};
-```
-
-### Layout
-Anpassa dimensioner i `src/styles/dimensions.ts`:
-```typescript
-export const Layout = {
-  // Responsiva inställningar
-};
-```
-
-## 📚 Dokumentation
-
-Se `docs/KENHOMES_UI_BLUEPRINT.pdf` för:
-- Komplett navigationskarta
-- UI-komponent hierarki
-- Design specifikationer
-- Förbättringsförslag
-
-## 🐛 Felsökning
-
-### Vanliga problem
-
-1. **Metro bundler fel**
-   ```bash
-   npx react-native start --reset-cache
-   ```
-
-2. **Android build fel**
-   ```bash
-   cd android && ./gradlew clean && cd ..
-   npm run android
-   ```
-
-3. **Dependencies problem**
-   ```bash
-   rm -rf node_modules
-   npm install
-   ```
-
-## 🚀 Deployment
-
-### För produktion
-1. Generera signed APK
-2. Optimera assets
-3. Konfigurera release builds
-
-### Expo alternatativ
+### **Linting & TypeScript**
 ```bash
-npx expo build:android
+npx expo install --fix  # Fixa version-konflikter
 ```
 
-## 👥 Utvecklingsteam
+### **Lägg till nya moduler**
+1. Skapa JSON-data i `src/data/`
+2. Lägg till hook i `src/hooks/useData.ts`
+3. Skapa screen i `src/screens/`
+4. Uppdatera navigation i `src/navigation/AppNavigator.tsx`
 
-Utvecklad som prototyp baserad på AVY-app crawling och analys.
+### **Byta logotyp**
+1. Lägg PNG-fil i `assets/branding/kenhomes_logo.png`
+2. Starta om Metro: `npx expo start --clear`
+
+## 📱 Kompatibilitet
+
+- ✅ **Android** 5.0+ (API 21+)
+- ✅ **iOS** 11.0+
+- ✅ **Webb** (via Expo Web)
+- ✅ **Expo Go** för snabb testning
+
+## 🎨 Branding
+
+### **Färger**
+- **Primär**: `#1E3233` (mörk grönblå)
+- **Sekundär**: `#FFD700` (guld)
+- **Interaktion**: `#fd2d00` (röd ram)
+- **Bakgrund**: `#FFFFFF` (vit)
+- **Kort**: `#F1F3F4` (ljusgrå)
+
+### **Typografi**
+- **Headers**: Bold, stor storlek
+- **Body**: Regular, läsbar storlek
+- **Badges**: Små, fetstil
 
 ## 📄 Licens
 
-Prototyp för utvärdering och utveckling.
+Detta projekt är en utbildnings- och demonstrationsklon av AVY:s Boende-app för KENHOMES. 
+Respekterar AVY:s upphovsrätt och använder endast egen branding och innehåll.
 
 ---
 
-**Status**: ✅ Funktionell prototyp redo för testning
-**Version**: 1.0.0
-**Senast uppdaterad**: 2025-08-12
+**🏠✨ KENHOMES - Din kompletta boendeassistent! ✨🏠**
